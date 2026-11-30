@@ -1,0 +1,9 @@
+﻿check,result
+Booking No 고유,True
+공급사 Hotel_CD 고유,True
+상태값 매핑 누락 0건,True
+체크아웃-체크인 = 숙박일수,True
+호텔 결합 후 행 수 불변,True
+ADR > 0,True
+kept_amount ≤ SalePrice,True
+room_product 빈 문자열 건수,0
