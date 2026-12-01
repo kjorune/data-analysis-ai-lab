@@ -1,0 +1,6 @@
+method,alert_days_mean,incident_users_mean,incident_users_min,incident_users_max,normal_users_mean,incident_alert_days_mean
+현재 v2.2,842.0,29.0,29.0,29.0,299.0,38.0
+IF8_E,842.0,29.0,29.0,29.0,229.0,65.0
+IF_Z8_2D_v1,842.0,19.44,16.0,22.0,143.04,24.12
+재구성 Z8 v1(참고),842.0,25.47,22.0,30.0,310.01,33.83
+팀원 채널별 IF,842.0,33.0,33.0,33.0,257.0,131.0

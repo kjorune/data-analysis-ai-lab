@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIEM봤다 발표 자료</title>
+<style>
+:root { color-scheme: light; font-family: system-ui, "Malgun Gothic", sans-serif; background: #f3f5f7; color: #192534; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(100% - 2rem, 76rem); margin: 2rem auto; }
+h1 { margin: .6rem 0; font-size: clamp(1.65rem, 4vw, 2.5rem); }
+a { color: #174e91; text-underline-offset: .2em; }
+p { line-height: 1.6; }
+nav { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; margin: 1.25rem 0 .85rem; }
+button, select { min-height: 2.65rem; max-width: 100%; padding: .4rem .7rem; border: 1px solid #a0acba; border-radius: .35rem; background: #fff; color: inherit; font: inherit; }
+button { cursor: pointer; }
+button:disabled { color: #596579; background: #e8edf1; cursor: default; }
+:focus-visible { outline: 3px solid #1958a6; outline-offset: 3px; }
+figure { margin: 0; }
+figure img { display: block; width: 100%; height: auto; background: white; border: 1px solid #d5dce5; border-radius: .35rem; }
+figcaption { margin-top: .7rem; line-height: 1.55; }
+.deck-list { padding: 0; list-style: none; margin-top: 1.25rem; display: grid; gap: .75rem; }
+.deck-list a { display: flex; align-items: baseline; justify-content: space-between; gap: .75rem; padding: 1.05rem; border: 1px solid #d5dce5; border-radius: .35rem; background: #fff; }
+.deck-list span { color: #3e4f64; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>SIEM봤다 발표 자료</h1>
+<p>최종 발표 자료 31장 중 분석 과정과 결과를 설명하는 6장입니다.</p>
+<nav aria-label="슬라이드 이동">
+  <button type="button" id="previous" disabled>이전</button>
+  <label for="slide-picker">슬라이드</label>
+  <select id="slide-picker">
+<option value="0">원본 4장 · 문제 정의와 접근 방식</option>
+<option value="1">원본 8장 · 사용자별 행동 기준선</option>
+<option value="2">원본 13장 · 행동지표 중복 검토</option>
+<option value="3">원본 16장 · 탐지 모델 성능 비교</option>
+<option value="4">원본 18장 · 모델 선택</option>
+<option value="5">원본 20장 · 결과 해석과 데이터 한계</option>
+  </select>
+  <button type="button" id="next">다음</button>
+</nav>
+<figure>
+  <img id="slide-image" src="slides/slide-04.jpg" alt="원본 4장 · 문제 정의와 접근 방식" width="1440" height="810">
+  <figcaption id="slide-caption" aria-live="polite">원본 4장 · 문제 정의와 접근 방식</figcaption>
+</figure>
+</main>
+<script>
+const slides = [{"path": "slides/slide-04.jpg", "alt": "원본 4장 · 문제 정의와 접근 방식"}, {"path": "slides/slide-08.jpg", "alt": "원본 8장 · 사용자별 행동 기준선"}, {"path": "slides/slide-13.jpg", "alt": "원본 13장 · 행동지표 중복 검토"}, {"path": "slides/slide-16.jpg", "alt": "원본 16장 · 탐지 모델 성능 비교"}, {"path": "slides/slide-18.jpg", "alt": "원본 18장 · 모델 선택"}, {"path": "slides/slide-20.jpg", "alt": "원본 20장 · 결과 해석과 데이터 한계"}];
+
+const previous = document.querySelector("#previous");
+const next = document.querySelector("#next");
+const picker = document.querySelector("#slide-picker");
+const image = document.querySelector("#slide-image");
+const caption = document.querySelector("#slide-caption");
+
+function showSlide(index) {
+  const slide = slides[index];
+  if (!slide) return;
+
+  image.src = slide.path;
+  image.alt = slide.alt;
+  caption.textContent = slide.alt;
+  picker.value = String(index);
+  previous.disabled = index === 0;
+  next.disabled = index === slides.length - 1;
+}
+
+previous.addEventListener("click", () => showSlide(Number(picker.value) - 1));
+next.addEventListener("click", () => showSlide(Number(picker.value) + 1));
+picker.addEventListener("change", () => showSlide(Number(picker.value)));
+document.addEventListener("keydown", (event) => {
+  if (event.target === picker || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  const steps = { ArrowLeft: -1, ArrowRight: 1 };
+  if (!Object.hasOwn(steps, event.key)) return;
+
+  event.preventDefault();
+  showSlide(Number(picker.value) + steps[event.key]);
+});
+showSlide(0);
+</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+stage,count,unit
+normalized_sshd,1364,event_rows
+normalized_nginx,2223,event_rows
+normalized_sysmon,5082,event_rows
+normalized_audit,456,event_rows
+integrated_timeline,9125,event_rows
+work_sessions,146,sessions
+detection_signals,76,signals
+scored_sessions,146,sessions

@@ -9,3 +9,4 @@ data_local/
 *.sqlite
 *.sqlite3
 *.log
+/projects/roastery-location-analysis/artifacts/
