@@ -1,0 +1,6 @@
+session_id,detection_type,method,severity,server_class,link
+demo-a,rule-a,rule,high,high,direct
+demo-a,rule-a,rule,high,high,linked
+demo-a,behavior-a,behavior,,medium,direct
+demo-a,configuration,config,,high,direct
+demo-b,rule-b,rule,medium,medium,linked
