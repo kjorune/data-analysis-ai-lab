@@ -9,4 +9,5 @@ data_local/
 *.sqlite
 *.sqlite3
 *.log
-/projects/roastery-location-analysis/artifacts/
+/study(학습)/03_python(파이썬)/day18(18일차)/roastery-location-analysis/artifacts/
+/study(학습)/03_python(파이썬)/day18(18일차)/roastery-location-analysis/data/raw/

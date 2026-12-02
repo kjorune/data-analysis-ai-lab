@@ -4,4 +4,4 @@
 
 점포 수가 적은 상권에서는 가게 한 곳의 매출이 점포당 평균을 크게 바꿀 수 있다고 봤습니다. 상권마다 점포 수와 매출 분포를 확인하고, 탐색에서 발견한 문제를 후보 선정 기준에 반영했습니다.
 
-[데이터 탐색 노트북](../../projects/roastery-location-analysis/notebooks/01-eda.ipynb) · [후보 선정 노트북](../../projects/roastery-location-analysis/notebooks/02-location-scoring.ipynb)
+[데이터 탐색 노트북](<roastery-location-analysis/notebooks/01-eda.ipynb>) · [후보 선정 노트북](<roastery-location-analysis/notebooks/02-location-scoring.ipynb>)

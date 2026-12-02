@@ -15,7 +15,7 @@
 
 ## 실행
 
-상권 분석 폴더에서 실행합니다. 전처리 스크립트는 공개 원본 5개를 읽고 `artifacts/preprocessing/`에 새 CSV를 만듭니다. 노트북은 저장소에 함께 있는 `data/processed/`를 읽으므로 전처리를 다시 돌리지 않아도 열 수 있습니다.
+상권 분석 폴더에서 실행합니다. [공개 자료 제공처](<data/README.md>)에서 원본 5개를 받아 `data/raw/`에 둡니다. 전처리 스크립트는 이 자료를 읽고 `artifacts/preprocessing/`에 새 CSV를 만듭니다. 노트북은 저장소에 함께 있는 `data/processed/`를 읽으므로 전처리를 다시 돌리지 않아도 열 수 있습니다.
 
 ```sh
 python -m pip install -r requirements-analysis.txt

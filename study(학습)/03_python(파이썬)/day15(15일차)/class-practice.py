@@ -1,7 +1,7 @@
 
 """
 클래스 (교실, 등급) : 프로그래밍에서는 객체(object)
-객체는 사물    
+객체는 사물
 프로그래밍에서는 일종의 가상세계를 만드는 것과 비슷해요
 가상세계는 사물이 있다. (사물이나 인물이나 장소나 우리가 정의를 내릴 수 있는 어떤 것들 다)
 객체라 부릅니다.
@@ -13,8 +13,8 @@
 """
 
 """
-자동차에는 바퀴가 있다. 문이 있고 트렁크, 엔진, 
-자동차는 달린다. 멈춘다. 우회전, 좌회전,     
+자동차에는 바퀴가 있다. 문이 있고 트렁크, 엔진,
+자동차는 달린다. 멈춘다. 우회전, 좌회전,
 
 행위자 : 자동차
 행위 : 달린다. 멈춘다. 우회전, 좌회전
@@ -45,7 +45,7 @@ class Car():
         print("띵동띵동 우회전 중")
     def turn_left(self):
         print("좌아아아회전~~~")
- 
+
 # car = Car()
 # car.drive()
 # car.stop()
@@ -57,11 +57,11 @@ class Cooker ():
         pass
     # def shop_for_ingredients(self):
     # def prepare_ingredients(self):
-    # def cook_soop(self):    
+    # def cook_soop(self):
     # def plate_soup(self):
     # def taste_soup(self):
-    
-    def make(self, make_time, make_owner) : 
+
+    def make(self, make_time, make_owner) :
             print(make_time)
             print(make_owner)
 
@@ -86,7 +86,7 @@ cooker.make(make_time, make_owner)
 # print(my_car.wheels)
 # print(my_car.trunk)
 
-""" 
+"""
 우리의 가상세계에서는 내가 만든 자동차가 (스펙이 동일한) 여러대 있을 수도 있음
 내가 만든 자동차를 여러개 초기화 해야한다
 
@@ -117,4 +117,3 @@ my_car = Car()  #인스턴스화 객체를 부여(역할을 부여? 소환한다
 your_car = Car()    #동적할당, 객체를 호출, 메모리에 만들어 놓는다 ## 메모리 공간에 car2 이라는 값으로 저장되요
 his_car = Car()     ## 메모리 공간에 car3 이라는 값으로 저장되요
 her_car = Car()     ## 메모리 공간에 car4 이라는 값으로 저장되요
-

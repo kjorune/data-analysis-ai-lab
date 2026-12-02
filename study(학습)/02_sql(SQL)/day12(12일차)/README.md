@@ -19,3 +19,4 @@
 ## 결과물
 
 - [상권 데이터 추출 SQL](<roastery-query-notes.md>) : AI가 작성한 공간 계산을 포함한 PostgreSQL·PostGIS 쿼리다.
+- [호텔 검색 회복률 SQL 후속 실습](<../../../projects(프로젝트)/01_hotel-search(호텔검색_미니프로젝트)/appendix(부록)/day31(31일차)/hotel-zero-result-recovery.md>) : 이후 프로젝트 집계를 GPT 도움으로 다시 확인했다.

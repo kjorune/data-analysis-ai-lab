@@ -4,4 +4,4 @@
 
 SGD 분류기는 시험용 와인 36개 중 31개를 맞혔습니다. 정확도는 86.1%였고, 기준선의 정확도는 38.9%였습니다. 혼동행렬로 어느 품종을 다른 품종으로 예측했는지도 확인했습니다. 한 번 나눈 시험 데이터에서 얻은 결과입니다.
 
-Codex의 도움을 받아 작성한 실습입니다. [네 가지 특성을 정해 진행한 분류 노트북](../python-pandas/day-17-wine-baseline.ipynb) · [학습 데이터에서 특성을 고른 후속 실습](../../ai-labs/wine-classification/feature-selection.ipynb)
+Codex의 도움을 받아 작성한 실습입니다. [네 가지 특성을 정해 진행한 분류 노트북](<day-17-wine-baseline.ipynb>) · [학습 데이터에서 특성을 고른 후속 실습](<wine-classification/feature-selection.ipynb>)

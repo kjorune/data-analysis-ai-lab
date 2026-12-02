@@ -106,7 +106,7 @@ def go_walk(owner_role, pet_role, places_by_purpose):
 #         print("강아지 기다리기")
 #     elif pet_role == "마킹하기":
 #         print("강아지 기다리기")
-#     else:    
+#     else:
 #         print("계속걷기")
 #     return "잠깐쉬기"
 # print(go_walk(p_arounding, park))
@@ -115,7 +115,7 @@ def go_walk(owner_role, pet_role, places_by_purpose):
 
 def potty(owner_role, pet_role):
     """야외배변시키기"""
-    
+
     for prepare_pottty in potty_step:
         print(prepare_pottty)
         print("주인 기다리기")
@@ -124,7 +124,7 @@ def potty(owner_role, pet_role):
 
 def play(owner_role, pet_role, toys):
     """놀아주기"""
-    
+
     if toys == "원반":
         print("원반 던지기")
     else:
