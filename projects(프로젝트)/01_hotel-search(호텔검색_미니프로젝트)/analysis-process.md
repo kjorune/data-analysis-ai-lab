@@ -1,13 +1,13 @@
-# 호텔 검색 합성 분석 과정
+# 호텔 검색 분석 과정
 
-관측 검색 기록에서 확인한 비율을 합성 데이터의 생성 기준으로 썼습니다. 생성 후 행 수와 지표의 분자·분모를 기록해, 결과가 어떤 입력과 규칙에서 나왔는지 확인할 수 있게 했습니다.
+팀은 처음에 검색 방법과 조건 변경이 탐색 성과에 미치는 영향을 보고자 했다. 2026년 8월 28~31일에 과제 참여자 41명이 남긴 검색 세션 43개와 검색 296건에서, 결과 0건 뒤 같은 세션에서 바로 다음 검색이 이어졌는지와 결과가 나왔는지를 셌다. 팀장이 관측 비율을 출발점으로 합성 사용자 10,000명의 검색 흐름을 만들었고, 두 분석에서 검색 0건률과 즉시 회복률의 분모를 같은 방식으로 정의했다.
 
 | 단계 | 중간 데이터와 결과 |
 | --- | --- |
-| 관측 기록에서 생성 기준 계산 | [관측 지표와 분자·분모](data/processed/baseline-metrics.csv) |
+| 검색 흐름 집계 | 같은 세션의 0건 검색과 바로 다음 검색을 짝지어 재검색 140건과 즉시 회복 24건을 셌다. [관측 지표와 분자·분모](data/processed/baseline-metrics.csv) · [31일차 SQL 검토](<appendix(부록)/day31(31일차)/hotel-zero-result-recovery.md>) |
 | 합성 시나리오 입력 정의 | [확률 파라미터](data/processed/generation-parameters.csv) |
 | 합성 DB 생성 후 구조 확인 | [테이블별 행 수](data/processed/enlarged-table-counts.csv) |
 | 대조군·실험군의 검색 흐름 비교 | [분자·분모별 결과](results/metric_results.csv) · [검색 상태 전이](results/transition_counts.csv) · [구간별 결과](results/segment_results.csv) |
-| 합성 모형 안에서의 결과 변동 확인 | [조건부 구간](results/metric_bootstrap_ci.csv) |
+| 합성 조건 안에서의 결과 변동 확인 | 실험군과 대조군의 지표 차이를 퍼센트포인트로 비교했다. [합성 조건별 지표 차이와 구간](results/metric_bootstrap_ci.csv) |
 
-[공개용 주피터 노트북](notebooks/01-metrics-from-aggregates.ipynb)은 기존 분석 노트북의 지표 검산을 공개 집계표로 따라 합니다. 행 단위 분석에 사용한 합성 DB는 이 저장소에 포함하지 않았습니다. 군 간 차이는 실제 사용자에게서 관측한 효과가 아닌 생성 규칙의 결과입니다.
+[검산 노트북](notebooks/01-metrics-from-aggregates.ipynb)은 공개 집계표에서 분자와 분모를 읽어 비율을 다시 계산한다. 실험군은 지역 변경과 회복 확률 가정을 함께 바꿨으므로 각 조건의 효과는 구분할 수 없다. [발표 12장과 16장](presentation/README.md)

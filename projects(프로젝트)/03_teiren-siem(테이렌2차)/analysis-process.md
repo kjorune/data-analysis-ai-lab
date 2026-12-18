@@ -1,13 +1,13 @@
 # TEIREN SIEM 분석 과정
 
-제공받은 로그 4종의 시각과 계정 표기를 맞춘 뒤 통합 타임라인을 만들었습니다. 세션을 연결하고 탐지 신호를 계산한 뒤 어떤 세션부터 조사할지 정했습니다.
+팀은 제공받은 로그 4종의 시각과 계정 표기를 맞추고 통합 전후의 행 수가 9,125행인지 확인했다. 업무로 분류한 기록을 세션으로 묶고, 탐지 신호를 점수로 합쳐 먼저 조사할 세션을 골랐다.
 
 | 단계 | 공개한 중간 데이터와 결과 |
 | --- | --- |
 | 로그 4종 정규화 및 통합 타임라인 생성 | [로그별 행 수와 통합 후 행 수](data/processed/stage-counts.csv) |
-| 업무 세션 구성 | [세션 유형별 건수](data/processed/session-types.csv) |
-| 탐지 신호를 세션에 귀속하고 점수 합산 | [위험점수 구간별 세션 수](results/risk-score-distribution.csv) |
-| 기준점수와 연결 신뢰도를 바꿔 결과 비교 | [가중치 민감도 집계](results/risk-sensitivity.csv) |
-| 경보 세션의 판정 근거 검토 | [최종 결과](README.md) |
+| 업무 세션 146개 구성 | 직접 이어진 기록과 시각·서버로 이어졌다고 추정한 기록을 구분했다. [세션 유형별 건수](data/processed/session-types.csv) · [54일차 연결 근거 검토](<appendix(부록)/day54(54일차)/README.md>) |
+| 세션별 위험점수 계산 | 같은 세션에서 같은 유형의 신호는 가장 높은 값 하나를 남기고 유형별 점수를 더했다. [위험점수 구간별 세션 수](results/risk-score-distribution.csv) |
+| 가중치를 바꿔 결과 비교 | 기본 점수와 추정 연결에 주는 가중치를 바꾼 27개 조합에서 경보 세션은 같은 4개였다. [가중치 민감도 집계](results/risk-sensitivity.csv) |
+| 경보 세션의 판정 근거 검토 | 발표의 경보 조건은 점수 100점 이상 또는 서로 다른 ATT&CK 전술 3개 이상이었다. 전술은 공격 목적의 분류다. [발표 19장과 21장](presentation/README.md) |
 
-위 파일은 프로젝트에 저장된 단계별 결과에서 계정·IP·개별 세션 식별값을 제외하고 집계한 자료입니다. [검산 노트북](notebooks/01-stage-and-risk-check.ipynb)에서 실제 행 수와 세션 수를 대조합니다. 점수 계산 셀은 [가상 입력](data/demo-signals.csv)을 사용합니다.
+[검산 노트북](notebooks/01-stage-and-risk-check.ipynb)은 공개 집계표로 행 수와 세션 수를 대조한다. 신호를 세션 점수로 합치는 계산은 [가상 입력](data/demo-signals.csv)으로 확인할 수 있다.
