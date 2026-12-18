@@ -1,3 +1,9 @@
 # AI 실습
 
-- [Claude 에이전트 · Windows 실습 환경](<claude-agent-windows/README.md>)
+Claude 에이전트를 Windows에서 실행하다가 웹 데모를 켠 채로 패키지를 설치할 수 없는 문제를 만났다. 실행 방식을 고치고, 운영체제에 따라 달라지는 파일 경로를 테스트에서 어떻게 비교할지도 살펴봤다.
+
+- [Windows에서 웹 데모를 실행하고 MCP 설정을 확인한 과정](claude-agent-windows/README.md)에 수정한 내용과 테스트 명령을 적었다.
+- [매장 매출 분석 도구 설계](<../automation(자동화)/README.md>)에서는 허용할 조회와 승인이 필요한 작업을 나눴다. 고객 연락처를 가리는 일은 코드가 맡고 매출 변화를 설명하는 일은 모델이 맡도록 구상했다.
+- [분석에 사용한 프롬프트](../docs/analysis-prompts.md)에서는 호텔 검색 DB를 줄일 때 남긴 지시 원문과 프로젝트 기록으로 재구성한 예시를 구분했다.
+
+[첫 화면](../README.md)

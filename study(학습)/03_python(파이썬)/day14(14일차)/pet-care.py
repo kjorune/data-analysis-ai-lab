@@ -89,29 +89,13 @@ def prepare_walk(owner_role,pet_role):
     return "산책출발"
 #print(prepare_walk(owner_role="prepare_walk",pet_role="p_prepare_walk"))
 
-def go_walk(owner_role, pet_role, places_by_purpose):
+def go_walk(pet_action):
     """산책하기"""
-    if p_waiting_step == "냄새맡기" or "마킹하기":
+    if pet_action in p_waiting_step:
         print("강아지 기다리기")
     else:
         print("계속걷기")
     return "잠깐쉬기"
-
-## 산책을 간다 -> 장소 공원 도착 -> 강아지 행동(변수 리스트) -> 기다리기 -> 잠깐 쉬기 순서로 구현할 예정
-# def go_walk(pet_role, places_by_purpose):
-#     """산책하기"""
-#         places_by_purpose = "park"
-#         print("공원에 도착한다")
-#     if pet_role == "냄새맡기":
-#         print("강아지 기다리기")
-#     elif pet_role == "마킹하기":
-#         print("강아지 기다리기")
-#     else:
-#         print("계속걷기")
-#     return "잠깐쉬기"
-# print(go_walk(p_arounding, park))
-
-
 
 def potty(owner_role, pet_role):
     """야외배변시키기"""
@@ -149,8 +133,7 @@ def treat(owner_role, pet_role, treats):
 prepare_walk(owner_role="prepare_walk",pet_role="p_prepare_walk")
 
 # 2) 강아지랑 산책하기
-print(go_walk(owner_role="go_walk"
-              ,pet_role="p_go_walk",places_by_purpose="park"))
+print(go_walk("냄새맡기"))
 
 # 3) 야외배변 시키기
 print(potty(owner_role="potty",pet_role="p_potting"))

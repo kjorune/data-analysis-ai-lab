@@ -149,7 +149,6 @@ R-ONE은 개별 매물의 예산 적합성을 판정하지 않고 후보 상권 
 
 ## 7. 재현 방법
 
-- [입력 데이터와 공개 출처](<../../03_python(파이썬)/day18(18일차)/roastery-location-analysis/data/README.md>)에 있는 파일을 로스터리 분석 폴더의 data/raw/ 아래에 둡니다. 초기 가공 코드에는 상권 경계 압축을 extracted/seoul_trade_area_boundaries/에 풀어 놓은 입력이 필요합니다.
-- 임대료를 다시 수집할 때는 RONE_API_KEY 환경변수를 설정한 후 [R-ONE 수집 코드](<collect-rone-commercial-rent.py>)를 실행합니다. 가공을 시작하기 전에 임대료 CSV가 data/raw/에 있는지 확인합니다.
-- [상권 전처리](<prepare-trade-areas.py>)와 [외국인 유입지수 계산](<build-foreign-visitor-index.py>)을 순서대로 실행합니다. 두 코드는 로스터리 분석 폴더의 artifacts/preprocessing/에 결과를 저장합니다.
-- [환경에 필요한 패키지](<../../03_python(파이썬)/day18(18일차)/roastery-location-analysis/requirements-analysis.txt>)와 [공개 집계에서 그림을 그리는 코드](<plot-roastery-portfolio.py>)를 함께 볼 수 있습니다.
+[18일차 실행 방법](<../../03_python(파이썬)/day18(18일차)/roastery-location-analysis/analysis-process.md>)에서 공개 가공 CSV로 노트북을 실행하는 방법과 원본을 내려받아 가공하는 방법을 볼 수 있습니다. 6일차 그림은 [시각화 코드](plot-roastery-portfolio.py)가 공개 가공 CSV를 읽어 그립니다.
+
+이 일차의 [상권 전처리 코드](prepare-trade-areas.py)를 그대로 실행하려면 상권 경계 파일을 로스터리 분석 폴더의 `data/raw/extracted/seoul_trade_area_boundaries/`에 풀어 두고, 용도지역 압축 파일은 원래의 `UQ111`로 시작하는 이름을 씁니다. 임대료 참고자료를 다시 수집할 때는 `RONE_API_KEY` 환경변수를 설정한 후 [R-ONE 수집 코드](collect-rone-commercial-rent.py)를 실행합니다. [외국인 유입지수 계산 코드](build-foreign-visitor-index.py)도 가공 기록과 함께 남겼습니다.

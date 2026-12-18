@@ -1,4 +1,6 @@
-# 포트폴리오 데이터 추출 SQL
+# 로스터리카페 상권 추출 SQL 메모
+
+후보 상권을 골라낸 기준을 PostgreSQL과 PostGIS 쿼리로 정리했습니다. 공간 계산 코드는 AI가 작성했습니다. 아래 쿼리를 실행하려면 원본 자료를 먼저 각 쿼리에 적힌 테이블과 열 이름으로 불러와야 합니다. [공개 결과표와 Python 가공 코드](<../../03_python(파이썬)/day18(18일차)/roastery-location-analysis/analysis-process.md>)
 
 ## 1. 준공업지역 교차비율 50% 이상 상권 추출
 
