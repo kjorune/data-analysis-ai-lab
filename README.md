@@ -4,7 +4,7 @@
 
 피드백이나 제안은 [kjorune@gmail.com](mailto:kjorune@gmail.com)으로 받는다.
 
-[일차별 학습 기록](<study(학습)/README.md>) · [팀 프로젝트와 발표 자료](<projects(프로젝트)/README.md>) · [AI 실습](<ai-labs(AI실습)/README.md>) · [매장 자동화 구상](<automation(자동화)/README.md>)
+[일차별 학습 기록](<study(학습)/README.md>) · [프로젝트별 최종 결과물과 배운 점](<projects(프로젝트)/README.md>) · [AI 실습](<ai-labs(AI실습)/README.md>) · [매장 자동화 구상](<automation(자동화)/README.md>)
 
 ## 새싹에서 배운 것과 기술 스택
 
@@ -20,6 +20,10 @@
 | [BI와 실험 설계](<study(학습)/04_bi(BI)/README.md>) | 퍼널의 단계마다 누구를 분모에 넣는지 정했다. A/B 테스트에서는 배정 전 구매가 섞이지 않도록 배정일과 관측 기간부터 정했다. |
 | [AI 활용](<ai-labs(AI실습)/README.md>) | 상권 분석에서는 내가 정한 조건을 AI가 코드로 옮겼다. 호텔 검색에서는 AI와 작성한 SQL로 팀이 발표한 회복률을 다시 계산했다. |
 
+[분석서 만들기 교안과 과제](<study(학습)/01_analysis-planning(분석서만들기)/README.md#강의-교안과-실습>) · [Python 교안과 실습](<study(학습)/03_python(파이썬)/README.md#강의-교안과-실습>)
+
+강의별 실습과 결과물은 누구나 볼 수 있다. 교안 PDF는 수강 계정으로 열 수 있다.
+
 ## 개인 과제 · 로스터리카페를 옮긴다면 어디부터 가 볼까?
 
 서울 상권 1,650곳에서 준공업지역이 면적의 절반 이상이고 커피·음료의 평일 하루 매출이 주말보다 높은 상권 33곳을 추렸다. 처음에 3위였던 문래역은 점포가 3곳뿐인데 점포당 추정매출이 유난히 높았다. 문래역은 현장에서 확인하기로 하고 나머지 32곳의 점수를 다시 계산했다.
@@ -30,15 +34,19 @@
 
 이전 조건과 외국인 유입 지표는 내가 정했다. AI가 제안한 매출 80%, 외국인 유입 20%를 기본값으로 택했고, 공간 계산과 순위 비교 코드는 AI가 작성했다.
 
-[처음 세운 기준](<study(학습)/01_analysis-planning(분석서만들기)/day06(6일차)/roastery-relocation-portfolio.md>) · [순위가 달라진 이유](<study(학습)/03_python(파이썬)/day18(18일차)/roastery-location-analysis/README.md>) · [데이터와 분석 과정](<study(학습)/03_python(파이썬)/day18(18일차)/roastery-location-analysis/analysis-process.md>)
+**문래역을 검토하면서 배운 점**
 
-## 팀 프로젝트
+점포당 매출만으로 순위를 매기면 세 점포의 실적을 상권 전체의 특성으로 오해하기 쉽다. 그래서 최종 후보표에 점포 수와 보정 전후 매출을 함께 적었다.
 
-| 프로젝트 | 내가 맡은 일 | 팀이 확인한 결과 |
+[최종 방문 후보 5곳과 점수표](<study(학습)/03_python(파이썬)/day18(18일차)/roastery-location-analysis/results/roastery_top5_candidates.csv>) · [처음 세운 기준](<study(학습)/01_analysis-planning(분석서만들기)/day06(6일차)/roastery-relocation-portfolio.md>) · [순위가 달라진 이유](<study(학습)/03_python(파이썬)/day18(18일차)/roastery-location-analysis/README.md>) · [데이터와 분석 과정](<study(학습)/03_python(파이썬)/day18(18일차)/roastery-location-analysis/analysis-process.md>)
+
+## 팀 프로젝트별 최종 결과물과 배운 점
+
+| 프로젝트와 최종 결과물 | 내가 맡은 일과 팀 결과 | 배운 점 |
 | --- | --- | --- |
-| [일본 호텔 검색](<projects(프로젝트)/01_hotel-search(호텔검색_미니프로젝트)/README.md>) | 결과가 0건인 검색 뒤에 무엇이 바뀌는지 보기로 하고, 재검색을 셀 기준과 예외를 정했다. | 참여자 41명의 검색 기록에서 결과 0건 뒤 같은 세션에서 다시 검색한 경우는 140건이었다. 이 중 **24건(17.1%)**은 바로 다음 검색에서 결과가 나왔다. [발표](<projects(프로젝트)/01_hotel-search(호텔검색_미니프로젝트)/presentation/README.md>) |
-| [테이렌 1차 · SIEM봤다](<projects(프로젝트)/02_siem-email(SIEM봤다_테이렌1차)/README.md>) | 팀장으로서 사건이 일어난 기간 안에 경보가 울렸는지 평가하자고 제안했다. | 합성 로그에서 경보량을 같게 맞추자 사건 사용자 70명 중 Z-score는 29명, 채널별 Isolation Forest는 33명을 찾았다. 팀은 경보 이유를 설명하기 쉬운 Z-score를 택했다. [발표](<projects(프로젝트)/02_siem-email(SIEM봤다_테이렌1차)/presentation/README.md>) |
-| [테이렌 2차 · TEIREN SIEM](<projects(프로젝트)/03_teiren-siem(테이렌2차)/README.md>) | Snowflake에서 로그를 조인해 시각이 맞지 않는 기록을 찾고, 특정 계정의 행동으로 보기 어려운 사례를 짚었다. | 로그 4종을 연결해 업무 세션 146개 중 **4개를 추가 조사 대상**으로 골랐다. [발표](<projects(프로젝트)/03_teiren-siem(테이렌2차)/presentation/README.md>) |
+| [일본 호텔 검색](<projects(프로젝트)/01_hotel-search(호텔검색_미니프로젝트)/README.md>)<br>[회복률 그래프](<projects(프로젝트)/01_hotel-search(호텔검색_미니프로젝트)/results/search-recovery-funnel.png>) · [발표](<projects(프로젝트)/01_hotel-search(호텔검색_미니프로젝트)/presentation/README.md>) | 재검색을 셀 기준과 예외를 정했다. 참여자 41명의 검색을 살폈다. 결과 0건 뒤 같은 세션에서 다시 검색한 140건 중 **24건(17.1%)**에서 바로 결과가 나왔다. | 다시 시도했을 때의 회복률을 구하려고 후속 검색이 없는 7건을 분모에서 뺐다. 이 7건만으로는 이탈 여부를 알 수 없었다. |
+| [테이렌 1차 · SIEM봤다](<projects(프로젝트)/02_siem-email(SIEM봤다_테이렌1차)/README.md>)<br>[모델 비교표](<projects(프로젝트)/02_siem-email(SIEM봤다_테이렌1차)/presentation/slides/slide-16.jpg>) · [발표](<projects(프로젝트)/02_siem-email(SIEM봤다_테이렌1차)/presentation/README.md>) | 팀장으로서 사건 기간 안에 경보가 울렸는지 평가하자고 제안했다. 합성 로그에서 사건 사용자 70명 중 Z-score는 29명, 채널별 Isolation Forest는 33명을 찾았다. | 한 사람에게 여러 날 경보가 울릴 수 있다. 두 방식의 경보량을 842행씩 맞추고, 그중 몇 명을 찾았는지 따로 비교했다. |
+| [테이렌 2차 · TEIREN SIEM](<projects(프로젝트)/03_teiren-siem(테이렌2차)/README.md>)<br>[탐지 결과](<projects(프로젝트)/03_teiren-siem(테이렌2차)/presentation/slides/slide-21.jpg>) · [발표](<projects(프로젝트)/03_teiren-siem(테이렌2차)/presentation/README.md>) | Snowflake에서 로그를 조인해 시각이 맞지 않는 사례를 찾았다. 팀은 업무 세션 146개 중 **4개를 조사 대상**으로 골랐다. | 같은 시각에 같은 서버에 남은 기록만으로는 누가 한 일인지 알기 어려웠다. 식별자로 확인한 연결과 추정한 연결을 나눴다. |
 
 [프로젝트별 중간 집계와 노트북](<projects(프로젝트)/README.md>) · [원본 GitHub 저장소](docs/original-repositories.md) · [분석에 쓴 프롬프트](docs/analysis-prompts.md)
 
