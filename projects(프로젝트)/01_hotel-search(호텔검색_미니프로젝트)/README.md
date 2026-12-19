@@ -19,6 +19,22 @@
 
 검색 0건률의 분모는 각 군의 전체 검색이다. 즉시 회복률의 분모는 0건 뒤 같은 세션에서 후속 검색이 이어진 건수다. 합성 표의 차이는 생성 조건을 반영한다. 지역 변경만의 효과와 서비스 적용 효과는 확인하지 않았다.
 
+## 최종 결과물
+
+- [최종 발표 발췌 5장](presentation/README.md) · [26~37일차 프로젝트 기록](<appendix(부록)/README.md>)
+- [검색 회복 퍼널](results/search-recovery-funnel.png) · [관측 지표별 분자·분모](data/processed/baseline-metrics.csv) · [합성 지표별 분자·분모](results/metric_results.csv)
+- [분석 과정](analysis-process.md) · [지표 검산 노트북](notebooks/01-metrics-from-aggregates.ipynb)
+
+팀원이 만든 최종 대시보드에서 가져온 그림이다. 8월 28~31일에 참여자 41명이 남긴 검색 296건만 집계했다.
+
+[![검색 296건 중 결과 0건 147건, 후속 검색 140건, 즉시 회복 24건](results/search-recovery-funnel.png)](presentation/README.md)
+
+## 배운 점
+
+**같은 24건이라도 분모를 바꾸면 질문이 달라진다.** 결과가 없었던 검색 147건을 모두 세면 16.3%다. 이 중 같은 세션에서 한 번 더 검색한 140건으로 좁히면 17.1%다. 다시 시도했을 때 결과가 나왔는지를 알고 싶어서 두 번째 비율을 썼다. 후속 검색이 없는 7건은 이유를 알 수 없어 이탈로 세지 않았다.
+
+**합성 실험에서는 무엇을 바꿨는지 먼저 봤다.** 실험군에서 지역을 바꾸는 조건과 회복 확률을 함께 조정했다. 두 집단의 차이만으로 지역 변경 기능을 넣었을 때의 효과를 추정할 수는 없었다.
+
 ## 역할
 
 ### 본인 직접
@@ -45,17 +61,12 @@
 - 숙박일 역전은 재검색 행동의 일부로 남겼다. 결과 목록에 연결되지 않은 클릭은 노출을 확인할 수 없어 노출 기준 집계에서 뺐다.
 - 순위별 클릭을 셀 때 같은 노출에서 반복한 클릭도 분자에 들어갔다. 노출당 클릭 이벤트 수와 클릭이 한 번이라도 있었던 노출의 비율을 따로 계산했다.
 
-## 결과물
-
-- [분석 과정](analysis-process.md) · [지표 검산 노트북](notebooks/01-metrics-from-aggregates.ipynb)
-- [관측 지표별 분자·분모](data/processed/baseline-metrics.csv) · [합성 지표별 분자·분모](results/metric_results.csv)
-- [발표 슬라이드](presentation/README.md) · [26~37일차 프로젝트 기록](<appendix(부록)/README.md>)
-
-## 한계와 배운 점
+## 분석의 한계
 
 종료나 재방문을 확인할 기록이 부족해 실제 이탈을 측정할 수 없었다. 예약 전환도 확인하지 못했다.
 
-## 어펜딕스
+## 관련 자료
 
 - [GPT 도움을 받은 검색 회복률 SQL 실습](<appendix(부록)/day31(31일차)/hotel-zero-result-recovery.md>)
 - [팀 원본 저장소](https://github.com/ji0ung/sesac-data-analysis-mini-project)
+- [세 프로젝트의 최종 결과물과 배운 점](../README.md)
